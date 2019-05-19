@@ -1,0 +1,1 @@
+http://www.goddessfantasy.net/bbs/index.php?topic=31666.0
